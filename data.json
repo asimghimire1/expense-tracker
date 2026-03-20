@@ -1,0 +1,89 @@
+{
+  "budget": 100000,
+  "expenses": [
+    {
+      "id": "1773980610007",
+      "date": "3/20/2026",
+      "description": "Prev. money to be paid",
+      "amount": 20000,
+      "method": "Bank",
+      "createdAt": 1773980609989
+    },
+    {
+      "id": "1773984866150",
+      "date": "3/20/2026",
+      "description": "Petrol",
+      "amount": 600,
+      "method": "Bank",
+      "createdAt": 1773984866130
+    },
+    {
+      "id": "1773984881639",
+      "date": "3/20/2026",
+      "description": "Prev. money paid",
+      "amount": 9000,
+      "method": "Bank",
+      "createdAt": 1773984881619
+    },
+    {
+      "id": "1774026976505",
+      "date": "3/20/2026",
+      "description": "Expenses for Chaitra",
+      "amount": 7000,
+      "method": "Cash",
+      "isTransfer": true,
+      "transferFrom": "Bank",
+      "transferTo": "Cash",
+      "isToBeReturned": false,
+      "createdAt": 1774026976463
+    },
+    {
+      "id": "1774027017715",
+      "date": "3/20/2026",
+      "description": "Using as expenses",
+      "amount": 7000,
+      "method": "Cash",
+      "isTransfer": false,
+      "transferFrom": null,
+      "transferTo": null,
+      "isToBeReturned": false,
+      "createdAt": 1774027017706
+    },
+    {
+      "id": "1774027034921",
+      "date": "3/20/2026",
+      "description": "Savings in Cash",
+      "amount": 23000,
+      "method": "Cash",
+      "isTransfer": true,
+      "transferFrom": "Bank",
+      "transferTo": "Cash",
+      "isToBeReturned": false,
+      "createdAt": 1774027034906
+    },
+    {
+      "id": "1774027080649",
+      "date": "3/20/2026",
+      "description": "Mobile banking renew",
+      "amount": 400,
+      "method": "Bank",
+      "isTransfer": false,
+      "transferFrom": null,
+      "transferTo": null,
+      "isToBeReturned": false,
+      "createdAt": 1774027080636
+    },
+    {
+      "id": "1774027332487",
+      "date": "3/20/2026",
+      "description": "Kaji Thapa",
+      "amount": 15000,
+      "method": "Bank",
+      "isTransfer": false,
+      "transferFrom": null,
+      "transferTo": null,
+      "isToBeReturned": true,
+      "createdAt": 1774027332423
+    }
+  ]
+}
