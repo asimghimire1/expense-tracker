@@ -91,6 +91,25 @@ app.delete('/api/expenses/:id', (req, res) => {
   res.json({ success: true });
 });
 
+// Update expense (PATCH)
+app.patch('/api/expenses/:id', (req, res) => {
+  const { id } = req.params;
+  const data = readData();
+  const expenseIndex = data.expenses.findIndex(exp => exp.id === id);
+  
+  if (expenseIndex === -1) {
+    return res.status(404).json({ error: 'Expense not found' });
+  }
+  
+  data.expenses[expenseIndex] = {
+    ...data.expenses[expenseIndex],
+    ...req.body
+  };
+  
+  writeData(data);
+  res.json(data.expenses[expenseIndex]);
+});
+
 // Initialize and start server
 initializeDataFile();
 app.listen(PORT, () => {
